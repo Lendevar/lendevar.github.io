@@ -1,0 +1,216 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "meaning_ru": "мы",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 2,
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaning_ru": "покупать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 3,
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaning_ru": "частица завершённого действия",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 4,
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning_ru": "очень",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 5,
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning_ru": "много",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 6,
+      "hanzi": "辣",
+      "pinyin": "là",
+      "meaning_ru": "острый",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 7,
+      "hanzi": "蘑菇",
+      "pinyin": "mógu",
+      "meaning_ru": "гриб, грибы",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 8,
+      "hanzi": "这块",
+      "pinyin": "zhè kuài",
+      "meaning_ru": "этот (кусок)",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 9,
+      "hanzi": "豆腐",
+      "pinyin": "dòufu",
+      "meaning_ru": "тофу",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 10,
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "meaning_ru": "вкусный",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 11,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "meaning_ru": "она",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 12,
+      "hanzi": "每天",
+      "pinyin": "měitiān",
+      "meaning_ru": "каждый день",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 13,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning_ru": "есть, кушать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 14,
+      "hanzi": "一个",
+      "pinyin": "yí gè",
+      "meaning_ru": "один (счётное слово 个)",
+      "part_of_speech": "числительное"
+    },
+    {
+      "id": 15,
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "meaning_ru": "куриное яйцо",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 16,
+      "hanzi": "桌上",
+      "pinyin": "zhuōshang",
+      "meaning_ru": "на столе",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 17,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "meaning_ru": "иметься, есть",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 18,
+      "hanzi": "青菜",
+      "pinyin": "qīngcài",
+      "meaning_ru": "зелёные овощи, зелень",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 19,
+      "hanzi": "和",
+      "pinyin": "hé",
+      "meaning_ru": "и",
+      "part_of_speech": "союз"
+    },
+    {
+      "id": 20,
+      "hanzi": "黄瓜",
+      "pinyin": "huángguā",
+      "meaning_ru": "огурец",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 21,
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "meaning_ru": "сегодня",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 22,
+      "hanzi": "的",
+      "pinyin": "de",
+      "meaning_ru": "притяжательная/определительная частица",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 23,
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "meaning_ru": "блюдо, овощи",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 24,
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "meaning_ru": "неплохой",
+      "part_of_speech": "прилагательное"
+    }
+  ],
+  "texts": [
+    {
+      "id": 3,
+      "title": "Овощи, грибы, тофу и яйца (菜, 豆腐, 菇, 瓜, 蛋)",
+      "tokens": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        22,
+        7,
+        "。",
+        "\n",
+        8,
+        9,
+        4,
+        10,
+        "。",
+        "\n",
+        11,
+        12,
+        13,
+        14,
+        15,
+        "。",
+        "\n",
+        16,
+        17,
+        18,
+        19,
+        20,
+        "。",
+        "\n",
+        21,
+        22,
+        23,
+        24,
+        "。"
+      ],
+      "translation_ru": "Мы купили много острых грибов.\nЭтот тофу очень вкусный.\nОна каждый день ест одно куриное яйцо.\nНа столе есть зелёные овощи и огурцы.\nСегодняшние блюда неплохие."
+    }
+  ]
+}

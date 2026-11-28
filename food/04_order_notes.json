@@ -1,0 +1,241 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning_ru": "я",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 2,
+      "hanzi": "不",
+      "pinyin": "bù",
+      "meaning_ru": "не",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 3,
+      "hanzi": "能",
+      "pinyin": "néng",
+      "meaning_ru": "мочь",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 4,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning_ru": "есть",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 5,
+      "hanzi": "辣",
+      "pinyin": "là",
+      "meaning_ru": "острый; острое",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 6,
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "meaning_ru": "поэтому",
+      "part_of_speech": "союз"
+    },
+    {
+      "id": 7,
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "meaning_ru": "выбирать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 8,
+      "hanzi": "不要",
+      "pinyin": "bùyào",
+      "meaning_ru": "не надо, без",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 9,
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaning_ru": "это, этот",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 10,
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "meaning_ru": "немного, чуть-чуть",
+      "part_of_speech": "числительное"
+    },
+    {
+      "id": 11,
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaning_ru": "тоже; (в отрицании) совсем",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 12,
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "meaning_ru": "только, лишь",
+      "part_of_speech": "союз"
+    },
+    {
+      "id": 13,
+      "hanzi": "微辣",
+      "pinyin": "wēilà",
+      "meaning_ru": "слабоострый, слегка остро",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 14,
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "meaning_ru": "пожалуйста",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 15,
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "meaning_ru": "класть, добавлять",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 16,
+      "hanzi": "葱",
+      "pinyin": "cōng",
+      "meaning_ru": "зелёный лук",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 17,
+      "hanzi": "和",
+      "pinyin": "hé",
+      "meaning_ru": "и",
+      "part_of_speech": "союз"
+    },
+    {
+      "id": 18,
+      "hanzi": "蒜",
+      "pinyin": "suàn",
+      "meaning_ru": "чеснок",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 19,
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "meaning_ru": "миска (счётное слово)",
+      "part_of_speech": "счётное слово"
+    },
+    {
+      "id": 20,
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "meaning_ru": "лапша",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 21,
+      "hanzi": "香菜",
+      "pinyin": "xiāngcài",
+      "meaning_ru": "кинза, кориандр",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 22,
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "meaning_ru": "помогать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 23,
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "meaning_ru": "предлог (выносит дополнение перед глаголом)",
+      "part_of_speech": "предлог"
+    },
+    {
+      "id": 24,
+      "hanzi": "煮",
+      "pinyin": "zhǔ",
+      "meaning_ru": "варить",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 25,
+      "hanzi": "软",
+      "pinyin": "ruǎn",
+      "meaning_ru": "мягкий",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 26,
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "meaning_ru": "немного (после прилагательного: по-...)",
+      "part_of_speech": "наречие"
+    }
+  ],
+  "texts": [
+    {
+      "id": 1,
+      "title": "Пожелания и примечания к заказу",
+      "tokens": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        "，",
+        6,
+        7,
+        8,
+        5,
+        "。",
+        "\n",
+        9,
+        10,
+        11,
+        2,
+        5,
+        "，",
+        12,
+        13,
+        "。",
+        "\n",
+        14,
+        8,
+        15,
+        16,
+        17,
+        18,
+        "。",
+        "\n",
+        9,
+        19,
+        20,
+        8,
+        21,
+        "。",
+        "\n",
+        14,
+        22,
+        1,
+        23,
+        20,
+        24,
+        25,
+        26,
+        "。"
+      ],
+      "translation_ru": "Я не могу есть острое, поэтому выбираю «без острого».\nЭто совсем не остро, только слегка остро.\nПожалуйста, не кладите зелёный лук и чеснок.\nВ эту лапшу не надо кинзы.\nПожалуйста, сварите мне лапшу помягче."
+    }
+  ]
+}

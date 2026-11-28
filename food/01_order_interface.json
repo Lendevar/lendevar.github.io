@@ -1,0 +1,213 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning_ru": "я",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 2,
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "meaning_ru": "сначала",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 3,
+      "hanzi": "加入",
+      "pinyin": "jiārù",
+      "meaning_ru": "добавить (в)",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 4,
+      "hanzi": "购物车",
+      "pinyin": "gòuwùchē",
+      "meaning_ru": "корзина (для покупок)",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 5,
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "meaning_ru": "сейчас",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 6,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning_ru": "хотеть; нужно",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 7,
+      "hanzi": "立即",
+      "pinyin": "lìjí",
+      "meaning_ru": "немедленно, прямо сейчас",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 8,
+      "hanzi": "购买",
+      "pinyin": "gòumǎi",
+      "meaning_ru": "покупать, купить",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 9,
+      "hanzi": "点菜",
+      "pinyin": "diǎncài",
+      "meaning_ru": "заказывать еду",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 10,
+      "hanzi": "的",
+      "pinyin": "de",
+      "meaning_ru": "служебное слово (определения)",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 11,
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "meaning_ru": "время, момент",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 12,
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "meaning_ru": "выбирать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 13,
+      "hanzi": "规格",
+      "pinyin": "guīgé",
+      "meaning_ru": "параметры, размер",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 14,
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning_ru": "хорошо; готово",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 15,
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaning_ru": "показатель завершённости",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 16,
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "meaning_ru": "можно",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 17,
+      "hanzi": "买单",
+      "pinyin": "mǎidān",
+      "meaning_ru": "оплатить счёт",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 18,
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "meaning_ru": "вопросительная частица",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 19,
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaning_ru": "этот, эта",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 20,
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "meaning_ru": "миска, пиала (счётное слово)",
+      "part_of_speech": "счётное слово"
+    },
+    {
+      "id": 21,
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "meaning_ru": "лапша",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 22,
+      "hanzi": "外带",
+      "pinyin": "wàidài",
+      "meaning_ru": "на вынос",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 23,
+      "hanzi": "打包",
+      "pinyin": "dǎbāo",
+      "meaning_ru": "упаковать с собой",
+      "part_of_speech": "глагол"
+    }
+  ],
+  "texts": [
+    {
+      "id": 1,
+      "title": "Интерфейс заказа еды и напитков",
+      "tokens": [
+        1,
+        2,
+        3,
+        4,
+        "。",
+        "\n",
+        1,
+        5,
+        6,
+        7,
+        8,
+        "。",
+        "\n",
+        9,
+        10,
+        11,
+        6,
+        12,
+        13,
+        "。",
+        "\n",
+        1,
+        12,
+        14,
+        15,
+        "，",
+        16,
+        17,
+        18,
+        "？",
+        "\n",
+        19,
+        20,
+        21,
+        1,
+        6,
+        22,
+        23,
+        "。"
+      ],
+      "translation_ru": "Я сначала добавлю в корзину.\nЯ хочу купить прямо сейчас.\nПри заказе еды нужно выбрать параметры.\nЯ всё выбрал, можно оплатить?\nЭту лапшу я хочу взять с собой."
+    }
+  ]
+}

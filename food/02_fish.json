@@ -1,0 +1,158 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaning_ru": "этот, эта, это",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 2,
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "meaning_ru": "счётное слово для рыб и длинных предметов",
+      "part_of_speech": "счётное слово"
+    },
+    {
+      "id": 3,
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "meaning_ru": "рыба",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 4,
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning_ru": "очень",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 5,
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "meaning_ru": "свежий",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 6,
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaning_ru": "ты",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 7,
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "meaning_ru": "хотеть",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 8,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning_ru": "есть, кушать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 9,
+      "hanzi": "虾",
+      "pinyin": "xiā",
+      "meaning_ru": "креветка, креветки",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 10,
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "meaning_ru": "или (в вопросе)",
+      "part_of_speech": "союз"
+    },
+    {
+      "id": 11,
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "meaning_ru": "они",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 12,
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaning_ru": "покупать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 13,
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaning_ru": "частица завершённого действия",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 14,
+      "hanzi": "螃蟹",
+      "pinyin": "pángxie",
+      "meaning_ru": "краб",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 15,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning_ru": "я",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 16,
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaning_ru": "любить, нравиться",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 17,
+      "hanzi": "鱿鱼",
+      "pinyin": "yóuyú",
+      "meaning_ru": "кальмар",
+      "part_of_speech": "существительное"
+    }
+  ],
+  "texts": [
+    {
+      "id": 2,
+      "title": "Рыба и морепродукты (鱼, 虾, 蟹, 鱿鱼)",
+      "tokens": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        "。",
+        "\n",
+        6,
+        7,
+        8,
+        9,
+        10,
+        3,
+        "？",
+        "\n",
+        11,
+        12,
+        13,
+        14,
+        "。",
+        "\n",
+        15,
+        16,
+        8,
+        17,
+        "。"
+      ],
+      "translation_ru": "Эта рыба очень свежая.\nТы хочешь съесть креветки или рыбу?\nОни купили крабов.\nЯ люблю есть кальмара."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaning_ru": "этот, эта, это",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 2,
+      "hanzi": "猪肉",
+      "pinyin": "zhūròu",
+      "meaning_ru": "свинина",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 3,
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning_ru": "очень",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 4,
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "meaning_ru": "дорогой",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 5,
+      "hanzi": "面条",
+      "pinyin": "miàntiáo",
+      "meaning_ru": "лапша",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 6,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning_ru": "хотеть, заказывать, брать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 7,
+      "hanzi": "鸡肉",
+      "pinyin": "jīròu",
+      "meaning_ru": "курица (курятина)",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 8,
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "meaning_ru": "или (в вопросе)",
+      "part_of_speech": "союз"
+    },
+    {
+      "id": 9,
+      "hanzi": "牛肉",
+      "pinyin": "niúròu",
+      "meaning_ru": "говядина",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 10,
+      "hanzi": "他",
+      "pinyin": "tā",
+      "meaning_ru": "он",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 11,
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaning_ru": "любить, нравиться",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 12,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning_ru": "есть, кушать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 13,
+      "hanzi": "鸭肉",
+      "pinyin": "yāròu",
+      "meaning_ru": "утка (утятина)",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 14,
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "meaning_ru": "сегодня",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 15,
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "meaning_ru": "иметься, есть",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 16,
+      "hanzi": "鹅肉",
+      "pinyin": "éròu",
+      "meaning_ru": "гусь (гусятина)",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 17,
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "meaning_ru": "вопросительная частица",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 18,
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "meaning_ru": "мы",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 19,
+      "hanzi": "不",
+      "pinyin": "bù",
+      "meaning_ru": "не",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 20,
+      "hanzi": "太",
+      "pinyin": "tài",
+      "meaning_ru": "слишком",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 21,
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning_ru": "много",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 22,
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "meaning_ru": "мясо",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 23,
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "meaning_ru": "кусок (счётное слово)",
+      "part_of_speech": "счётное слово"
+    }
+  ],
+  "texts": [
+    {
+      "id": 1,
+      "title": "Мясо и птица (肉, 猪, 牛, 鸡, 鸭, 鹅)",
+      "tokens": [
+        1,
+        23,
+        2,
+        3,
+        4,
+        "。",
+        "\n",
+        5,
+        6,
+        7,
+        8,
+        9,
+        "？",
+        "\n",
+        10,
+        11,
+        12,
+        13,
+        "。",
+        "\n",
+        14,
+        15,
+        16,
+        17,
+        "？",
+        "\n",
+        18,
+        19,
+        12,
+        20,
+        21,
+        22,
+        "。"
+      ],
+      "translation_ru": "Эта свинина очень дорогая.\nЛапша будет с курицей или с говядиной?\nОн любит есть утку (утятину).\nСегодня есть гусь (гусятина)?\nМы не едим слишком много мяса."
+    }
+  ]
+}

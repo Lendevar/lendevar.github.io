@@ -88,18 +88,162 @@
       cursor: not-allowed;
     }
 
-    /* Top Control Bar */
-    .toolbar {
+    /* Top Control Bar Spoiler */
+    .toolbar-spoiler {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .toolbar-summary {
+      padding: 13px 18px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+      user-select: none;
+      transition: background-color 0.15s;
+    }
+
+    .toolbar-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .toolbar-summary:hover {
+      background: #f8fafc;
+    }
+
+    .toolbar-summary-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toolbar-chevron {
+      display: inline-block;
+      font-size: 11px;
+      color: var(--text-muted);
+      transition: transform 0.15s ease;
+    }
+
+    .toolbar-spoiler[open] .toolbar-chevron {
+      transform: rotate(90deg);
+    }
+
+    .toolbar {
       padding: 14px 18px;
+      border-top: 1px solid #f1f5f9;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 10px;
+    }
+
+    /* Topics ("Темы") Card */
+    .topics-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
       box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-      margin-bottom: 20px;
+      margin-bottom: 16px;
+    }
+
+    .topics-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .topics-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-topic {
+      background: #f8fafc;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .btn-topic:hover {
+      background: #f1f5f9;
+    }
+
+    .btn-topic.active {
+      background: #eff6ff;
+      color: var(--accent);
+      border-color: #bfdbfe;
+    }
+
+    .topic-files-panel {
+      display: none;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .topic-files-panel.open {
+      display: flex;
+    }
+
+    .btn-topic-file {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .btn-topic-file:hover:not(:disabled) {
+      background: #f8fafc;
+      border-color: #93c5fd;
+      color: var(--accent);
+    }
+
+    .btn-topic-file.loaded {
+      background: #dcfce7;
+      border-color: #86efac;
+      color: #15803d;
+    }
+
+    .topics-status {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    .topics-status.visible {
+      display: block;
+    }
+
+    .topics-status.error {
+      color: #dc2626;
     }
 
     .file-group {
@@ -302,6 +446,42 @@
     .btn-cards:hover {
       background: #dbeafe;
       border-color: #93c5fd;
+    }
+
+    .btn-cards.btn-learned {
+      background: #dcfce7;
+      color: #15803d;
+      border-color: #bbf7d0;
+    }
+
+    .btn-cards.btn-learned:hover {
+      background: #bbf7d0;
+      border-color: #86efac;
+    }
+
+    .status-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-forget-all {
+      background: #fef2f2;
+      color: #dc2626;
+      border: 1px solid #fecaca;
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s;
+    }
+
+    .btn-forget-all:hover {
+      background: #fee2e2;
+      border-color: #fca5a5;
     }
 
     /* Anki Modal */
@@ -1079,9 +1259,16 @@
   <div class="container">
     <div class="app-meta">
       <span>HanziReader</span>
-      <span class="version-badge">Версия v10</span>
+      <span class="version-badge">Версия v13</span>
     </div>
-    <div class="toolbar">
+    <details id="filesSpoiler" class="toolbar-spoiler">
+      <summary class="toolbar-summary">
+        <span class="toolbar-summary-left">
+          <span class="toolbar-chevron">▶</span>
+          <span>Память и файлы</span>
+        </span>
+      </summary>
+      <div class="toolbar">
       <div class="file-group">
         <input type="file" id="jsonFileInput" class="file-input" accept=".json,application/json" />
         <button type="button" id="loadJsonBtn" class="btn-primary">Загрузить JSON</button>
@@ -1110,7 +1297,10 @@
       </div>
 
       <div id="statusBar" class="status-bar">
-        <span id="statusMessage">Загружен встроенный пример (8 слов, 1 текст).</span>
+        <div class="status-left">
+          <span id="statusMessage">Загружен встроенный пример (8 слов, 1 текст).</span>
+          <button type="button" id="forgetAllBtn" class="btn-forget-all" title="Очистить весь словарный запас">Забыть всё</button>
+        </div>
         <div class="legend">
           <span class="legend-item"><span class="legend-dot" style="background:#ffffff"></span>Не знаю</span>
           <span class="legend-item"><span class="legend-dot" style="background:var(--learning-bg)"></span>Учу</span>
@@ -1118,6 +1308,26 @@
         </div>
       </div>
     </div>
+    </details>
+
+    <section class="topics-card" aria-label="Темы">
+      <div class="topics-header">
+        <span class="vocab-title">Темы</span>
+        <div class="topics-buttons">
+          <button type="button" id="topicFoodBtn" class="btn-topic">Еда</button>
+        </div>
+      </div>
+      <div id="foodFilesPanel" class="topic-files-panel">
+        <button type="button" class="btn-topic-file" data-topic-file="food/01_meat.json">Мясо</button>
+        <button type="button" class="btn-topic-file" data-topic-file="food/02_fish.json">Рыба</button>
+        <button type="button" class="btn-topic-file" data-topic-file="food/03_vegetables.json">Овощи</button>
+        <button type="button" class="btn-topic-file" data-topic-file="food/03_portion_broth_toppings.json">Посыпки и порции</button>
+        <button type="button" class="btn-topic-file" data-topic-file="food/01_order_interface.json">Интерфейс заказа</button>
+        <button type="button" class="btn-topic-file" data-topic-file="food/04_order_notes.json">Примечания</button>
+        <button type="button" class="btn-topic-file" data-topic-file="food/02_drinks_temp_sugar.json">Температура и сахар</button>
+      </div>
+      <div id="topicsStatus" class="topics-status"></div>
+    </section>
 
     <section class="vocab-card" aria-label="Словарный запас">
       <div class="vocab-info">
@@ -1125,7 +1335,15 @@
         <span id="vocabCountBadge" class="vocab-badge">0 слов</span>
       </div>
       <div class="vocab-actions">
-        <button type="button" id="openCardsBtn" class="btn-cards">
+        <button type="button" id="openCardsLearnedBtn" class="btn-cards btn-learned" title="Карточки: изученные слова">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="7" width="14" height="14" rx="2"></rect>
+            <path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
+            <polygon points="10 11 11.2 13.4 13.8 13.8 11.9 15.6 12.3 18.2 10 17 7.7 18.2 8.1 15.6 6.2 13.8 8.8 13.4 10 11"></polygon>
+          </svg>
+          <span>Карточки</span>
+        </button>
+        <button type="button" id="openCardsLearningBtn" class="btn-cards" title="Карточки: изучаемые слова">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="3" y="7" width="14" height="14" rx="2"></rect>
             <path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
@@ -1172,7 +1390,16 @@
     <div class="text-write-card">
       <span class="text-write-label">Тренажёр по текущему тексту</span>
       <div class="vocab-actions">
-        <button type="button" id="openMatchBtn" class="btn-cards">
+        <button type="button" id="openMatchLearnedBtn" class="btn-cards btn-learned" title="Закрепление: изученные слова из текста">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 20v-9H2v9"></path>
+            <path d="M2 11V7h4v2h4V7h4v2h4V7h4v4"></path>
+            <path d="M9 20v-5a3 3 0 0 1 6 0v5"></path>
+            <path d="M2 20h20"></path>
+          </svg>
+          <span>Закрепление</span>
+        </button>
+        <button type="button" id="openMatchLearningBtn" class="btn-cards" title="Закрепление: изучаемые слова из текста">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M22 20v-9H2v9"></path>
             <path d="M2 11V7h4v2h4V7h4v2h4V7h4v4"></path>
@@ -1471,7 +1698,9 @@
     const toggleTranslationBtn = document.getElementById("toggleTranslationBtn");
     const fontSelect = document.getElementById("fontSelect");
     const eraseTextStatusesBtn = document.getElementById("eraseTextStatusesBtn");
-    const openMatchBtn = document.getElementById("openMatchBtn");
+    const forgetAllBtn = document.getElementById("forgetAllBtn");
+    const openMatchLearnedBtn = document.getElementById("openMatchLearnedBtn");
+    const openMatchLearningBtn = document.getElementById("openMatchLearningBtn");
     const openTextWriteBtn = document.getElementById("openTextWriteBtn");
 
     const popover = document.getElementById("wordPopover");
@@ -1607,7 +1836,52 @@
         };
       }
       saveStatuses();
-      updateVocabBadge();
+      const topicFoodBtn = document.getElementById("topicFoodBtn");
+    const foodFilesPanel = document.getElementById("foodFilesPanel");
+    const topicsStatus = document.getElementById("topicsStatus");
+    const topicFileButtons = document.querySelectorAll(".btn-topic-file");
+
+    function setTopicsStatus(msg, isError) {
+      topicsStatus.textContent = msg;
+      topicsStatus.classList.add("visible");
+      topicsStatus.classList.toggle("error", Boolean(isError));
+    }
+
+    topicFoodBtn.addEventListener("click", () => {
+      const isOpen = foodFilesPanel.classList.toggle("open");
+      topicFoodBtn.classList.toggle("active", isOpen);
+    });
+
+    topicFileButtons.forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const filePath = btn.dataset.topicFile;
+        if (!filePath) return;
+        const origText = btn.textContent;
+        btn.disabled = true;
+        setTopicsStatus(`Загрузка ${filePath}…`, false);
+
+        try {
+          const response = await fetch("./" + filePath, { cache: "no-cache" });
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+          }
+          const rawText = await response.text();
+          const ok = importJsonContent(rawText, filePath);
+          if (ok) {
+            btn.classList.add("loaded");
+            setTopicsStatus(`Загружен файл «${origText}» (${filePath}).`, false);
+          } else {
+            setTopicsStatus(`Ошибка структуры JSON в ${filePath}.`, true);
+          }
+        } catch (err) {
+          setTopicsStatus(`Не удалось загрузить ${filePath} (убедись, что файл лежит в папке food/ на хостинге).`, true);
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    });
+
+    updateVocabBadge();
     }
 
     function buildWordMap(words) {
@@ -2042,6 +2316,15 @@
       setStatusMsg(`Статусы изученных слов сброшены для «${title}».`, false);
     });
 
+    forgetAllBtn.addEventListener("click", () => {
+      wordStatuses = {};
+      saveStatuses();
+      updateVocabBadge();
+      applyStatusesToCurrentText();
+      hidePopoverImmediate();
+      setStatusMsg("Словарный запас очищен (все статусы сброшены).", false);
+    });
+
 
 
     // Initial render from saved library (or DEFAULT_DATA)
@@ -2049,7 +2332,8 @@
     populateTextSelect();
     renderText(0);
     const vocabCountBadge = document.getElementById("vocabCountBadge");
-    const openCardsBtn = document.getElementById("openCardsBtn");
+    const openCardsLearnedBtn = document.getElementById("openCardsLearnedBtn");
+    const openCardsLearningBtn = document.getElementById("openCardsLearningBtn");
     const ankiOverlay = document.getElementById("ankiOverlay");
     const ankiCounter = document.getElementById("ankiCounter");
     const ankiCloseBtn = document.getElementById("ankiCloseBtn");
@@ -2064,6 +2348,7 @@
 
     let ankiDeck = [];
     let ankiIndex = 0;
+    let ankiFilterMode = "learning";
 
     function getStudyWords() {
       const libByHanzi = new Map();
@@ -2110,7 +2395,9 @@
           emptyEl.className = "anki-empty-msg";
           ankiCenter.appendChild(emptyEl);
         }
-        emptyEl.textContent = "Пока нет изученных или изучаемых слов. Наведи на слово в тексте и отметь статус «Учу» или «Знаю».";
+        emptyEl.textContent = ankiFilterMode === "learned"
+          ? "Пока нет изученных слов. Наведи на слово в тексте и отметь статус «Знаю»."
+          : "Пока нет изучаемых слов. Наведи на слово в тексте и отметь статус «Учу».";
         return;
       }
 
@@ -2144,14 +2431,19 @@
       ankiNextBtn.classList.add(card.status === "learned" ? "status-learned" : "status-learning");
     }
 
-    function startAnkiQuiz() {
-      ankiDeck = shuffleArray(getStudyWords());
+    function startAnkiQuiz(filterStatus) {
+      if (filterStatus === "learned" || filterStatus === "learning") {
+        ankiFilterMode = filterStatus;
+      }
+      const filtered = getStudyWords().filter((w) => w.status === ankiFilterMode);
+      ankiDeck = shuffleArray(filtered);
       ankiIndex = 0;
       renderAnkiCard();
       ankiOverlay.classList.add("open");
     }
 
-    openCardsBtn.addEventListener("click", startAnkiQuiz);
+    openCardsLearnedBtn.addEventListener("click", () => startAnkiQuiz("learned"));
+    openCardsLearningBtn.addEventListener("click", () => startAnkiQuiz("learning"));
 
     ankiCloseBtn.addEventListener("click", () => {
       ankiOverlay.classList.remove("open");
@@ -2188,7 +2480,7 @@
       }
     });
 
-    ankiRestartBtn.addEventListener("click", startAnkiQuiz);
+    ankiRestartBtn.addEventListener("click", () => startAnkiQuiz(ankiFilterMode));
 
     const openVocabWriteBtn = document.getElementById("openVocabWriteBtn");
     const vocabWriteOverlay = document.getElementById("vocabWriteOverlay");
@@ -2434,6 +2726,7 @@
     const SLOT_KEYS = ["hanzi", "pinyin", "meaning"];
     let matchDeck = [];
     let matchIndex = 0;
+    let matchFilterMode = "learning";
     let matchCardState = {
       prefilled: "hanzi",
       filled: { hanzi: false, pinyin: false, meaning: false },
@@ -2546,7 +2839,9 @@
         matchRestartBtn.style.display = "none";
         const emptyEl = document.createElement("div");
         emptyEl.className = "anki-empty-msg";
-        emptyEl.textContent = "В текущем тексте нет слов из словаря.";
+        emptyEl.textContent = matchFilterMode === "learned"
+          ? "В текущем тексте нет изученных слов (статус «Знаю»)."
+          : "В текущем тексте нет изучаемых слов (статус «Учу»).";
         matchCenter.appendChild(emptyEl);
         return;
       }
@@ -2613,8 +2908,12 @@
       renderMatchOptions();
     }
 
-    function startMatchQuiz() {
-      matchDeck = shuffleArray(currentPracticeWords);
+    function startMatchQuiz(filterStatus) {
+      if (filterStatus === "learned" || filterStatus === "learning") {
+        matchFilterMode = filterStatus;
+      }
+      const filtered = currentPracticeWords.filter((w) => getWordStatus(w.hanzi) === matchFilterMode);
+      matchDeck = shuffleArray(filtered);
       matchIndex = 0;
       renderMatchCard();
       matchOverlay.classList.add("open");
@@ -2628,7 +2927,8 @@
       });
     });
 
-    openMatchBtn.addEventListener("click", startMatchQuiz);
+    openMatchLearnedBtn.addEventListener("click", () => startMatchQuiz("learned"));
+    openMatchLearningBtn.addEventListener("click", () => startMatchQuiz("learning"));
     matchCloseBtn.addEventListener("click", () => {
       matchOverlay.classList.remove("open");
     });
@@ -2657,7 +2957,7 @@
       updateMatchOptionsFont();
     });
 
-    matchRestartBtn.addEventListener("click", startMatchQuiz);
+    matchRestartBtn.addEventListener("click", () => startMatchQuiz(matchFilterMode));
 
     updateVocabBadge();
     setStatusMsg(`В памяти: ${appData.words.length} слов, ${appData.texts.length} текстов.`, false);

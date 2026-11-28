@@ -1,0 +1,252 @@
+{
+  "words": [
+    {
+      "id": 1,
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning_ru": "я",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 2,
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning_ru": "очень",
+      "part_of_speech": "наречие"
+    },
+    {
+      "id": 3,
+      "hanzi": "饿",
+      "pinyin": "è",
+      "meaning_ru": "голодный",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 4,
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning_ru": "хотеть; брать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 5,
+      "hanzi": "大份",
+      "pinyin": "dàfèn",
+      "meaning_ru": "большая порция",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 6,
+      "hanzi": "的",
+      "pinyin": "de",
+      "meaning_ru": "служебное слово",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 7,
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "meaning_ru": "мама",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 8,
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning_ru": "есть, кушать",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 9,
+      "hanzi": "得",
+      "pinyin": "de",
+      "meaning_ru": "служебное слово (степени)",
+      "part_of_speech": "частица"
+    },
+    {
+      "id": 10,
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "meaning_ru": "мало",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 11,
+      "hanzi": "她",
+      "pinyin": "tā",
+      "meaning_ru": "она",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 12,
+      "hanzi": "中份",
+      "pinyin": "zhōngfèn",
+      "meaning_ru": "средняя порция",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 13,
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "meaning_ru": "ребёнок",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 14,
+      "hanzi": "清汤",
+      "pinyin": "qīngtāng",
+      "meaning_ru": "светлый (неострый) бульон",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 15,
+      "hanzi": "红汤",
+      "pinyin": "hóngtāng",
+      "meaning_ru": "острый красный бульон",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 16,
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaning_ru": "любить",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 17,
+      "hanzi": "干拌",
+      "pinyin": "gānbàn",
+      "meaning_ru": "сухое смешивание (с соусом без бульона)",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 18,
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "meaning_ru": "лапша",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 19,
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "meaning_ru": "здесь",
+      "part_of_speech": "местоимение"
+    },
+    {
+      "id": 20,
+      "hanzi": "经典",
+      "pinyin": "jīngdiǎn",
+      "meaning_ru": "классический",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 21,
+      "hanzi": "牛肉面",
+      "pinyin": "niúròumiàn",
+      "meaning_ru": "лапша с говядиной",
+      "part_of_speech": "существительное"
+    },
+    {
+      "id": 22,
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "meaning_ru": "вкусный",
+      "part_of_speech": "прилагательное"
+    },
+    {
+      "id": 23,
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "meaning_ru": "хотеть",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 24,
+      "hanzi": "加",
+      "pinyin": "jiā",
+      "meaning_ru": "добавить",
+      "part_of_speech": "глагол"
+    },
+    {
+      "id": 25,
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaning_ru": "один",
+      "part_of_speech": "числительное"
+    },
+    {
+      "id": 26,
+      "hanzi": "个",
+      "pinyin": "gè",
+      "meaning_ru": "штука (счётное слово)",
+      "part_of_speech": "счётное слово"
+    },
+    {
+      "id": 27,
+      "hanzi": "煎蛋",
+      "pinyin": "jiāndàn",
+      "meaning_ru": "жареное яйцо",
+      "part_of_speech": "существительное"
+    }
+  ],
+  "texts": [
+    {
+      "id": 1,
+      "title": "Размер порции, бульон и добавки",
+      "tokens": [
+        1,
+        2,
+        3,
+        "，",
+        1,
+        4,
+        5,
+        6,
+        "。",
+        "\n",
+        7,
+        8,
+        9,
+        10,
+        "，",
+        11,
+        4,
+        12,
+        "。",
+        "\n",
+        13,
+        8,
+        14,
+        "，",
+        1,
+        8,
+        15,
+        "。",
+        "\n",
+        1,
+        16,
+        8,
+        17,
+        18,
+        "。",
+        "\n",
+        19,
+        6,
+        20,
+        21,
+        2,
+        22,
+        "，",
+        1,
+        23,
+        24,
+        25,
+        26,
+        27,
+        "。"
+      ],
+      "translation_ru": "Я очень голоден, мне большую порцию.\nМама ест мало, ей среднюю порцию.\nРебёнок ест светлый бульон, я ем острый красный.\nЯ люблю есть лапшу с соусом без бульона.\nКлассическая лапша с говядиной здесь очень вкусная, я хочу добавить жареное яйцо."
+    }
+  ]
+}

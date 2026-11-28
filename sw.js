@@ -1,4 +1,4 @@
-const CACHE_NAME = "hanzireader-pwa-v10";
+const CACHE_NAME = "hanzireader-pwa-v13";
 const SHARE_CACHE = "hanzireader-share-v1";
 const ASSETS = [
   "./",

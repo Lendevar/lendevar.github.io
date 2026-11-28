@@ -459,6 +459,27 @@
       border-color: #86efac;
     }
 
+    .action-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 6px 4px 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #f8fafc;
+    }
+
+    .action-group-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-right: 2px;
+    }
+
+    .btn-cards.icon-only {
+      padding: 7px 9px;
+    }
+
     .status-left {
       display: flex;
       align-items: center;
@@ -1259,7 +1280,7 @@
   <div class="container">
     <div class="app-meta">
       <span>HanziReader</span>
-      <span class="version-badge">Версия v13</span>
+      <span class="version-badge">Версия v14</span>
     </div>
     <details id="filesSpoiler" class="toolbar-spoiler">
       <summary class="toolbar-summary">
@@ -1335,22 +1356,24 @@
         <span id="vocabCountBadge" class="vocab-badge">0 слов</span>
       </div>
       <div class="vocab-actions">
-        <button type="button" id="openCardsLearnedBtn" class="btn-cards btn-learned" title="Карточки: изученные слова">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="7" width="14" height="14" rx="2"></rect>
-            <path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
-            <polygon points="10 11 11.2 13.4 13.8 13.8 11.9 15.6 12.3 18.2 10 17 7.7 18.2 8.1 15.6 6.2 13.8 8.8 13.4 10 11"></polygon>
-          </svg>
-          <span>Карточки</span>
-        </button>
-        <button type="button" id="openCardsLearningBtn" class="btn-cards" title="Карточки: изучаемые слова">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="7" width="14" height="14" rx="2"></rect>
-            <path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
-            <polygon points="10 11 11.2 13.4 13.8 13.8 11.9 15.6 12.3 18.2 10 17 7.7 18.2 8.1 15.6 6.2 13.8 8.8 13.4 10 11"></polygon>
-          </svg>
-          <span>Карточки</span>
-        </button>
+        <div class="action-group">
+          <span class="action-group-label">Карточки</span>
+          <button type="button" id="openCardsLearnedBtn" class="btn-cards btn-learned icon-only" title="Карточки: изученные слова" aria-label="Карточки: изученные слова">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="8" y1="13" x2="16" y2="13"></line>
+              <line x1="8" y1="17" x2="14" y2="17"></line>
+            </svg>
+          </button>
+          <button type="button" id="openCardsLearningBtn" class="btn-cards icon-only" title="Карточки: изучаемые слова" aria-label="Карточки: изучаемые слова">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="7" width="14" height="14" rx="2"></rect>
+              <path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"></path>
+              <polygon points="10 11 11.2 13.4 13.8 13.8 11.9 15.6 12.3 18.2 10 17 7.7 18.2 8.1 15.6 6.2 13.8 8.8 13.4 10 11"></polygon>
+            </svg>
+          </button>
+        </div>
         <button type="button" id="openVocabWriteBtn" class="btn-cards">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="3" y="3" width="18" height="18" rx="3"></rect>
@@ -1390,24 +1413,27 @@
     <div class="text-write-card">
       <span class="text-write-label">Тренажёр по текущему тексту</span>
       <div class="vocab-actions">
-        <button type="button" id="openMatchLearnedBtn" class="btn-cards btn-learned" title="Закрепление: изученные слова из текста">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 20v-9H2v9"></path>
-            <path d="M2 11V7h4v2h4V7h4v2h4V7h4v4"></path>
-            <path d="M9 20v-5a3 3 0 0 1 6 0v5"></path>
-            <path d="M2 20h20"></path>
-          </svg>
-          <span>Закрепление</span>
-        </button>
-        <button type="button" id="openMatchLearningBtn" class="btn-cards" title="Закрепление: изучаемые слова из текста">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 20v-9H2v9"></path>
-            <path d="M2 11V7h4v2h4V7h4v2h4V7h4v4"></path>
-            <path d="M9 20v-5a3 3 0 0 1 6 0v5"></path>
-            <path d="M2 20h20"></path>
-          </svg>
-          <span>Закрепление</span>
-        </button>
+        <div class="action-group">
+          <span class="action-group-label">Закрепление</span>
+          <button type="button" id="openMatchLearnedBtn" class="btn-cards btn-learned icon-only" title="Закрепление: изученные слова из текста" aria-label="Закрепление: изученные слова из текста">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 20v-9H2v9"></path>
+              <path d="M2 11V7h4v2h4V7h4v2h4V7h4v4"></path>
+              <path d="M9 20v-5a3 3 0 0 1 6 0v5"></path>
+              <path d="M2 20h20"></path>
+            </svg>
+          </button>
+          <button type="button" id="openMatchLearningBtn" class="btn-cards icon-only" title="Закрепление: изучаемые слова из текста" aria-label="Закрепление: изучаемые слова из текста">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="1"></rect>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+              <line x1="3" y1="15" x2="21" y2="15"></line>
+              <line x1="9" y1="4" x2="9" y2="10"></line>
+              <line x1="15" y1="10" x2="15" y2="15"></line>
+              <line x1="9" y1="15" x2="9" y2="20"></line>
+            </svg>
+          </button>
+        </div>
         <button type="button" id="openTextWriteBtn" class="btn-cards">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="3" y="3" width="18" height="18" rx="3"></rect>
@@ -1836,52 +1862,7 @@
         };
       }
       saveStatuses();
-      const topicFoodBtn = document.getElementById("topicFoodBtn");
-    const foodFilesPanel = document.getElementById("foodFilesPanel");
-    const topicsStatus = document.getElementById("topicsStatus");
-    const topicFileButtons = document.querySelectorAll(".btn-topic-file");
-
-    function setTopicsStatus(msg, isError) {
-      topicsStatus.textContent = msg;
-      topicsStatus.classList.add("visible");
-      topicsStatus.classList.toggle("error", Boolean(isError));
-    }
-
-    topicFoodBtn.addEventListener("click", () => {
-      const isOpen = foodFilesPanel.classList.toggle("open");
-      topicFoodBtn.classList.toggle("active", isOpen);
-    });
-
-    topicFileButtons.forEach((btn) => {
-      btn.addEventListener("click", async () => {
-        const filePath = btn.dataset.topicFile;
-        if (!filePath) return;
-        const origText = btn.textContent;
-        btn.disabled = true;
-        setTopicsStatus(`Загрузка ${filePath}…`, false);
-
-        try {
-          const response = await fetch("./" + filePath, { cache: "no-cache" });
-          if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-          }
-          const rawText = await response.text();
-          const ok = importJsonContent(rawText, filePath);
-          if (ok) {
-            btn.classList.add("loaded");
-            setTopicsStatus(`Загружен файл «${origText}» (${filePath}).`, false);
-          } else {
-            setTopicsStatus(`Ошибка структуры JSON в ${filePath}.`, true);
-          }
-        } catch (err) {
-          setTopicsStatus(`Не удалось загрузить ${filePath} (убедись, что файл лежит в папке food/ на хостинге).`, true);
-        } finally {
-          btn.disabled = false;
-        }
-      });
-    });
-
-    updateVocabBadge();
+      updateVocabBadge();
     }
 
     function buildWordMap(words) {
@@ -2958,6 +2939,51 @@
     });
 
     matchRestartBtn.addEventListener("click", () => startMatchQuiz(matchFilterMode));
+
+    const topicFoodBtn = document.getElementById("topicFoodBtn");
+    const foodFilesPanel = document.getElementById("foodFilesPanel");
+    const topicsStatus = document.getElementById("topicsStatus");
+    const topicFileButtons = document.querySelectorAll(".btn-topic-file");
+
+    function setTopicsStatus(msg, isError) {
+      topicsStatus.textContent = msg;
+      topicsStatus.classList.add("visible");
+      topicsStatus.classList.toggle("error", Boolean(isError));
+    }
+
+    topicFoodBtn.addEventListener("click", () => {
+      const isOpen = foodFilesPanel.classList.toggle("open");
+      topicFoodBtn.classList.toggle("active", isOpen);
+    });
+
+    topicFileButtons.forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const filePath = btn.dataset.topicFile;
+        if (!filePath) return;
+        const origText = btn.textContent;
+        btn.disabled = true;
+        setTopicsStatus(`Загрузка ${filePath}…`, false);
+
+        try {
+          const response = await fetch("./" + filePath, { cache: "no-cache" });
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+          }
+          const rawText = await response.text();
+          const ok = importJsonContent(rawText, filePath);
+          if (ok) {
+            btn.classList.add("loaded");
+            setTopicsStatus(`Загружен файл «${origText}» (${filePath}).`, false);
+          } else {
+            setTopicsStatus(`Ошибка структуры JSON в ${filePath}.`, true);
+          }
+        } catch (err) {
+          setTopicsStatus(`Не удалось загрузить ${filePath} (убедись, что файл лежит в папке food/ на хостинге).`, true);
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    });
 
     updateVocabBadge();
     setStatusMsg(`В памяти: ${appData.words.length} слов, ${appData.texts.length} текстов.`, false);
